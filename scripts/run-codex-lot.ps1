@@ -1,4 +1,4 @@
-# Lance UN acteur codex (exec) sur un lot, dans son worktree, en mode detache.
+﻿# Lance UN acteur codex (exec) sur un lot, dans son worktree, en mode detache.
 # Reutilise le mecanisme du SL (BinaryLocator/ActorRunner) : codex.exe exec, prompt sur
 # stdin en UTF-8 sans BOM, clefs API retirees (mode abonnement), sandbox bypass pour dev.
 # Demande de Hajar (2026-07-18) : deleguer les lots a codex, hors quota Claude, survivant.
@@ -36,6 +36,7 @@ $OutputEncoding = New-Object System.Text.UTF8Encoding($false)
 
 $last = Join-Path $Worktree "codex-last.txt"
 Log "demarrage codex ($codex) dans $Worktree"
+$startLine = (Get-Content $log -Encoding UTF8 | Measure-Object -Line).Lines
 Set-Location $Worktree
 $brief = Get-Content $BriefFile -Raw -Encoding UTF8
 # codex exec : tache lue sur stdin ; --json = evenements au fil de l'eau ; bypass sandbox
@@ -58,9 +59,24 @@ try {
     $wtName = Split-Path $Worktree -Leaf
     $lastMsg = if (Test-Path $last) { (Get-Content $last -Raw -Encoding UTF8).Trim() } else { "" }
     $env:SPRINTLAUNCHER_HOME = $repoRoot
-    & dotnet run --project $notifyProj --verbosity quiet -- --actor codex --level info `
-        --text "Delegation codex terminee (exit $exitCode) : $wtName" --context $lastMsg 2>&1 |
-        ForEach-Object { Add-Content -Path $log -Value ("[notify] " + [string]$_) -Encoding UTF8 }
+    # Limite d'utilisation Codex : codex rend 0 sans rien faire ; le dire au lieu d'un faux « terminé ».
+    $text = "Delegation codex terminee (exit $exitCode) : $wtName"
+    $runLines = Get-Content $log -Encoding UTF8 | Select-Object -Skip $startLine
+    $limit = $runLines | Select-String -Pattern 'hit your usage limit[^"]*' | Select-Object -Last 1
+    if ($limit) { $text = "Codex ARRETE par sa limite d'utilisation : $wtName — " + $limit.Matches[0].Value; Log $text }
+    # notify.exe compilé : `dotnet run` lit le global.json du dossier courant (SERZENIA = SDK 10 absent) et échoue sans bruit.
+    $notifyExe = Join-Path $notifyProj "bin\Debug\net8.0\notify.exe"
+    if (Test-Path $notifyExe) {
+        & $notifyExe --actor codex --level info --text $text --context $lastMsg 2>&1 |
+            ForEach-Object { Add-Content -Path $log -Value ("[notify] " + [string]$_) -Encoding UTF8 }
+    } else {
+        Push-Location $repoRoot
+        try {
+            & dotnet run --project $notifyProj --verbosity quiet -- --actor codex --level info `
+                --text $text --context $lastMsg 2>&1 |
+                ForEach-Object { Add-Content -Path $log -Value ("[notify] " + [string]$_) -Encoding UTF8 }
+        } finally { Pop-Location }
+    }
 } catch {
     Log ("notify Slack echoue: " + $_.Exception.Message)
 }
