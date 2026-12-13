@@ -22,7 +22,7 @@ plus forte que les classes de taille des maquettes d'origine (`.btile{width:56px
    - HAJAR : « agrandis de 5 % » : hors Accueil et rangées défilantes validés, chaque porte (gauche ET droite) = taille de l'ancienne icône + 5 % (hauteur), le contrôle du point 3 vérifie ce +5 % (tolérance 1 px) ;
    - elles prennent le MÊME dessin que la nouvelle charte (même forme de porte, même sujet intérieur, même trait, mêmes portes nues en haut/bas, même zellige)
      MAIS avec les COULEURS de l'appli actuelle : porte REMPLIE de la couleur pleine d'aujourd'hui de cette icône (+ zellige 10 %), DESSIN INTÉRIEUR EN BLANC (flèche du retour comprise, plus jamais violette)
-     et TRAIT DU DESSIN DEUX FOIS PLUS ÉPAIS que celui de la droite (Hajar : « plus de bold ») ; un éventuel point d'accent reste dans la couleur d'accent d'aujourd'hui (ex. jaune #FFD66B) ;
+     et TRAIT DU DESSIN DEUX FOIS PLUS ÉPAIS que celui de la droite (Hajar : « plus de bold ») ; FLÈCHES (retour, précédent, suivant…) : trait TROIS FOIS plus épais que la droite (Hajar : « plus de bold pour la flèche ») ; un éventuel point d'accent reste dans la couleur d'accent d'aujourd'hui (ex. jaune #FFD66B) ;
    - modèle validé par Hajar : `D:\SprintLauncher\scripts\briefs\v176-plus-reference\gauche-couleurs-aujourdhui-valide.png` (colonne du milieu = ta vue de gauche ; colonne de droite = vue de droite) ;
    - seule différence restante entre gauche et droite = les couleurs (remplissage) et l'épaisseur du dessin ; le reste de l'écran à gauche ne change pas (textes, fonds, mises en page d'aujourd'hui) ;
    - titres de colonnes : gauche « Couleurs d'aujourd'hui », droite « Nouvelle charte » ; le rendu explique ce changement ;
