@@ -17,3 +17,10 @@ REMPLACE le zellige d'une seule couleur de ton passage précédent par celui-ci,
 Avant chaque commit : `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Find-SecretShapes.ps1 -Path <fichier>` sur chaque fichier texte.
 Commit « PRÊT : oui — zellige couleurs douces », `git push origin codex/plus-icones-maquette-20261212`.
 Jamais Jira, jamais `.env`, jamais `git pull`, jamais `git stash`, jamais de réécriture d'historique, jamais `main`, jamais de livraison.
+
+## MISE À JOUR (Hajar, 12/12 19 h 45) — PRIORITAIRE sur l'intensité ci-dessus
+« Make the upper background behind the symbol 20 % opacity only, of a simple Moroccan Islamic design. »
+- Opacité du motif = **20 %** exactement (alpha 51 sur 255), sur la couleur pâle de la rubrique. Référence validée :
+  `D:\SprintLauncher\scripts\briefs\v176-plus-zellige-20-reference.png`.
+- Dessin **simple** de géométrie marocaine / islamique (étoile à 8 branches et petits losanges, aucun texte, aucune calligraphie, aucun symbole religieux
+  figuratif) ; pas de surcharge. Le reste du brief s'applique.
