@@ -15,7 +15,14 @@ plus forte que les classes de taille des maquettes d'origine (`.btile{width:56px
    l'ancienne. Le dessin intérieur (sujet) doit rester lisible : trait au moins aussi épais à l'écran qu'avant.
 3. Contrôle automatique ajouté au script : pour chaque paire, hauteur rendue de chaque porte nouvelle ≥ hauteur rendue de l'icône ancienne au même endroit (tolérance 2 px) ; liste des écarts dans
    `controle-tailles.json` et dans le rendu ; 0 écart attendu hors exceptions justifiées.
-4. Recapturer les paires concernées, mettre à jour `index.html` et le rendu `docs/revues/v176/codex-charte-icones-rendu.md` (section « Tailles » : cause, correction, nombre de paires refaites, contrôle).
+4. DEMANDE DE HAJAR — vue de GAUCHE (« Appli maintenant ») refaite dans le même esprit, pour comparer à design égal :
+   - les icônes de gauche prennent EXACTEMENT la même taille que celles de droite (même boîte, même place) ;
+   - elles prennent le MÊME dessin que la nouvelle charte (même forme de porte, même sujet intérieur, même trait, mêmes portes nues en haut/bas, même zellige)
+     MAIS avec les COULEURS de l'appli actuelle (violet, sarcelle, orange, fonds et remplissages tels qu'aujourd'hui pour chaque icône à cet endroit) ;
+   - seule différence restante entre gauche et droite = les couleurs ; le reste de l'écran à gauche ne change pas (textes, fonds, mises en page d'aujourd'hui) ;
+   - titres de colonnes : gauche « Couleurs d'aujourd'hui », droite « Nouvelle charte » ; le rendu explique ce changement ;
+   - le contrôle du point 3 vérifie aussi : taille gauche = taille droite (tolérance 1 px), et liste les écarts.
+5. Recapturer TOUTES les paires concernées, mettre à jour `index.html` et le rendu `docs/revues/v176/codex-charte-icones-rendu.md` (section « Tailles » : cause, correction, nombre de paires refaites, contrôle).
 
 Find-SecretShapes sur chaque fichier texte, commit « PRÊT : oui — icônes au moins aussi grandes qu'avant », `git push origin codex/plus-icones-maquette-20261212`.
 Jamais Jira, `.env`, `git pull`, `git stash`, `git clean`, réécriture d'historique, `main`, livraison ; rien sous `src/`.
