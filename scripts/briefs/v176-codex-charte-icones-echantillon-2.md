@@ -3,7 +3,7 @@
 Même copie `D:\wt-plus-icones`, branche `codex/plus-icones-maquette-20261212`, à partir de d2dc207a (« ÉCHANTILLON — … »).
 
 1. Vue de GAUCHE, fond des carrés / bandeaux derrière les portes (rangées, tuiles de Plus, rangée du plan…) : aujourd'hui un pastel sans lien avec la porte. À la place : DÉGRADÉ CLAIR DE LA COULEUR DE SA PORTE
-   (haut ≈ 14 % de la couleur de la porte mêlée au blanc, bas ≈ 30 %), zellige conservé ; même contraste porte ↔ fond pour toutes les cartes ; les couleurs doivent « se marier ».
+   (TRÈS LÉGER, Hajar « plus light » : haut ≈ 6 % de la couleur de la porte mêlée au blanc, bas ≈ 15 %), zellige conservé ; même contraste porte ↔ fond pour toutes les cartes ; les couleurs doivent « se marier ».
    Modèle : `D:\SprintLauncher\scripts\briefs\v176-plus-reference\gauche-fond-carre-degrade.png` (2e rangée). Vue de droite inchangée.
 2. Accueil, gauche : le bouton ZenIA en bas montre une porte blanche VIDE (micro disparu). Le micro doit être visible des deux côtés.
 3. Plus, gauche, « Modèles » : le dessin est en bleu plein, illisible → dessin BLANC sur porte de couleur, comme les autres.
