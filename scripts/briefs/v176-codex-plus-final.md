@@ -10,8 +10,11 @@ Supprime les fichiers non suivis laissés par les passages arrêtés (`plus_port
 `icones_adultes.py` qu'il charge) dans le même dossier. Ce sont des brouillons dessinés vite par le pilote : reprends le STYLE exactement, redessine chaque icône avec soin.
 1. **Carte** : carte arrondie comme dans l'appli ; bande haute = couleur pâle de la rubrique + zellige (étoiles à 8 branches et petits losanges) en NOIR à **10 %** d'opacité seulement ;
    bas de carte uni crème avec le mot (police et graisse de la planche : Hajar les aime).
-2. **Cadre de l'icône = PORTE MAROCAINE** : arc outrepassé (fer à cheval) blanc cassé, ombre douce prune très légère dessous, fin filet intérieur de la couleur de la rubrique
-   (comme l'encadrement d'une porte), entièrement à l'intérieur de la bande (ni coupé en haut ni par la bande du mot).
+2. **Cadre de l'icône = PORTE ISLAMIQUE à UNE SEULE LIGNE** (choix final de Hajar, 12/12 ~21 h 30, après plusieurs essais : « une seule ligne, pas deux cadres »,
+   puis « la deuxième mais plus grande, tu as de l'espace ») : arc outrepassé brisé (fer à cheval légèrement pointu en haut, qui se resserre sur des montants droits),
+   intérieur blanc cassé, bord ÉPAIS bien visible de la couleur de la rubrique, ombre douce prune très légère dessous ; AUCUN autre cadre (pas d'alfiz, pas d'étoiles
+   d'angle, pas de filet intérieur). GRANDE : elle occupe presque toute la hauteur de la bande colorée, sans être coupée en haut ni par la bande du mot ; icône agrandie en proportion.
+   Méthode exacte : `planche_porte5.py` (qui dérive de `planche_porte3.py` → `planche_porte2.py` → `planche_porte.py`), fonction `door_pts`.
 3. **Icônes** (Hajar : « j'aime les icônes et les polices » ; testeurs : les anciennes faisaient « enfantin / dessin animé ») : style moderne et décontracté, trait prune `#3A1B56`
    régulier à bouts arrondis, UNE seule couleur d'accent par RUBRIQUE (pas par icône) en petit détail plein :
    Ma vie = abricot `#FE9733` ; Mon plan et mes repères = lilas ; Réglages = turquoise `#3BBABE` ; Aide et confidentialité = lilas ; barre du bas = corail `#FD6639` ; barre du haut = turquoise.
