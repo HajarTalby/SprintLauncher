@@ -11,10 +11,10 @@ Supprime les fichiers non suivis laissés par les passages arrêtés (`plus_port
 1. **Carte** : carte arrondie comme dans l'appli ; bande haute = couleur pâle de la rubrique + zellige (étoiles à 8 branches et petits losanges) en NOIR à **10 %** d'opacité seulement ;
    bas de carte uni crème avec le mot (police et graisse de la planche : Hajar les aime).
 2. **Cadre de l'icône = PORTE ISLAMIQUE à UNE SEULE LIGNE** (choix final de Hajar, 12/12 ~21 h 30, après plusieurs essais : « une seule ligne, pas deux cadres »,
-   puis « la deuxième mais plus grande, tu as de l'espace ») : arc brisé légèrement pointu en haut, côtés DROITS qui descendent sans se resserrer (Hajar a refusé le resserrement du fer à cheval),
+   puis « la deuxième mais plus grande, tu as de l'espace ») : arc brisé à POINTE MARQUÉE en haut (variante « B », choisie par Hajar à 22 h : porte de médina reconnaissable), côtés DROITS qui descendent sans se resserrer (Hajar a refusé le resserrement du fer à cheval),
    intérieur blanc cassé, bord ÉPAIS bien visible de la couleur de la rubrique, ombre douce prune très légère dessous ; AUCUN autre cadre (pas d'alfiz, pas d'étoiles
    d'angle, pas de filet intérieur). GRANDE : elle occupe presque toute la hauteur de la bande colorée, sans être coupée en haut ni par la bande du mot ; icône agrandie en proportion.
-   Méthode exacte : `planche_porte6.py` (arc de 180° à 259°, qui dérive de `planche_porte5.py`, `planche_porte3.py` → `planche_porte2.py` → `planche_porte.py`), fonction `door_pts`.
+   Méthode exacte : `planche_porte7.py` (e = 0,5 × demi-largeur, R = 1,5 × demi-largeur, arc de 180° à 250,5° ; dérive de `planche_porte6.py`, `planche_porte5.py`, `planche_porte3.py` → `planche_porte2.py` → `planche_porte.py`), fonction `door_pts`.
 3. **Icônes** (Hajar : « j'aime les icônes et les polices » ; testeurs : les anciennes faisaient « enfantin / dessin animé ») : style moderne et décontracté, trait prune `#3A1B56`
    régulier à bouts arrondis, UNE seule couleur d'accent par RUBRIQUE (pas par icône) en petit détail plein :
    Ma vie = abricot `#FE9733` ; Mon plan et mes repères = lilas ; Réglages = turquoise `#3BBABE` ; Aide et confidentialité = lilas ; barre du bas = corail `#FD6639` ; barre du haut = turquoise.
